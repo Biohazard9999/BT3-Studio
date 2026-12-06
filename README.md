@@ -7,7 +7,7 @@
 **El editor visual todo-en-uno: saca los personajes del juego, retócalos a tu gusto, trae modelos de otros juegos y
 devuélvelo todo a tu ISO — sin tocar un solo archivo a mano.**
 
-![Versión](https://img.shields.io/badge/versión-v6.05-orange?style=for-the-badge)
+![Versión](https://img.shields.io/badge/versión-v6.20-orange?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/Windows-10%20%2F%2011-blue?style=for-the-badge&logo=windows)
 ![Blender](https://img.shields.io/badge/Blender-5.2.3%20LTS-ea7600?style=for-the-badge&logo=blender&logoColor=white)
 ![Licencia](https://img.shields.io/badge/licencia-todos%20los%20derechos%20reservados-red?style=for-the-badge)
@@ -102,6 +102,10 @@ jugar en consola, PCSX2 o el port de PC.
 
 **Ulises García Cámaras**
 📧 **ulisesgarciacameras_1@hotmail.com**
+📘 Facebook: **[facebook.com/bt3mods](https://www.facebook.com/bt3mods)** · 💬 Discord: **liche1334**
+
+### ❤️ ¿Te gusta BT3 Studio?
+Puedes apoyar el proyecto con una donación: **[PayPal — paypal.me/ugarciacameras](https://paypal.me/ugarciacameras)**. ¡Gracias!
 
 <br/>
 
